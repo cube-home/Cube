@@ -400,3 +400,9 @@ input[type="file"]::file-selector-button:hover {
 .login-with-google-btn {
     cursor: not-allowed;
 }
+
+.link-text {
+    color: #9ABDDC;
+    font-weight: 700;
+    text-decoration: none;
+}
