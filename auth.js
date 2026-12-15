@@ -1,7 +1,7 @@
 
 const LOGIN_PAGE = "login.html";
-const HOME_PAGE = "index.html";
-const ACCOUNT_PAGE = "home.html";
+const HOME_PAGE = "home.html";
+const ACCOUNT_PAGE = "login.html";
 
 const REDIRECT_URL =
     "https://open-testing-web.github.io/Simple-App/login.html";
