@@ -414,5 +414,3 @@ input[type="file"]::file-selector-button:hover {
     font-weight: 700;
     text-decoration: none;
 }
-
-:root { --cube-bg: #ffffff; --cube-header: #dceeff; --cube-button: #b9dcff; --cube-button-hover: #91c8ff; --cube-border: #9ABDDC; --cube-card: #f5f9ff; } :root[data-theme="dark"] { --cube-bg: #121820; --cube-header: #1c2938; --cube-button: #30465d; --cube-button-hover: #405f7b; --cube-border: #34495e; --cube-card: #1b2633; } /* Page background */ body { background-color: var(--cube-bg); transition: background-color 0.2s ease; } /* Header */ header { background-color: var(--cube-header); transition: background-color 0.2s ease; } /* Buttons */ button { background-color: var(--cube-button); border-color: var(--cube-border); transition: background-color 0.2s ease; } button:hover { background-color: var(--cube-button-hover); } /* Cards and containers */ .card, .container, .file-card { background-color: var(--cube-card); border-color: var(--cube-border); transition: background-color 0.2s ease; }
